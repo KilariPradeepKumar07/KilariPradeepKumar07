@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+# Hi, I'm Pradeep! 👋
+
+## LeetCode Coding Activity
+
+![LeetCode Heatmap](https://leetcode-calander-svg.vercel.app/kilaripradeep007)
+
+
 <!--
 **KilariPradeepKumar07/KilariPradeepKumar07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
